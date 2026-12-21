@@ -1,0 +1,21 @@
+baseURL = "https://evermore.underwoo.io/"
+title = "The Underwood Family"
+theme = "blowfish"
+locale = "en-us"
+relativeURLs = true
+enableRobotsTXT = true
+[taxonomies]
+  category = "categories"
+[params]
+  colorScheme = "blowfish"
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  [params.header]
+    layout = "basic"
+  [params.homepage]
+    layout = "profile"
+    showRecent = false
+  [params.author]
+    name = "The Underwood Family"
+    headline = "Folk music, family and history"
+    bio = "Folk songs on 6 and 12 string acoustic guitars, North Central West Virginia."
