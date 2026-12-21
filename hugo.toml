@@ -13,7 +13,9 @@ enableRobotsTXT = true
   [params.header]
     layout = "basic"
   [params.homepage]
-    layout = "profile"
+    layout = "hero"
+    homepageImage = "img/biplane-dusk.png"
+    disableHeroImageFilter = true
     showRecent = false
   [params.author]
     name = "The Underwood Family"
