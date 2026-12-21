@@ -1,0 +1,22 @@
+/* Songbook styles, scoped to .songbook and tied to Blowfish's colour variables + its html.dark toggle. */
+.songbook{--ac:rgb(var(--color-primary-600));--mut:rgb(var(--color-neutral-500));--card:rgb(var(--color-neutral-50));--bd:rgb(var(--color-neutral-300));--fg:rgb(var(--color-neutral-900));color:var(--fg);padding-bottom:3rem}
+html.dark .songbook{--ac:rgb(var(--color-primary-400));--mut:rgb(var(--color-neutral-400));--card:rgb(var(--color-neutral-900));--bd:rgb(var(--color-neutral-600));--fg:rgb(var(--color-neutral));}
+.songbook a{color:var(--ac)}
+.song-title{font-size:2.25rem;font-weight:800;line-height:1.2;margin:1.5rem 0 .2rem}
+.artist{margin:0;color:var(--mut);font-size:1.1rem}.notes{font-style:italic;color:var(--mut);font-size:.92em}
+.search,.tools{display:flex;flex-wrap:wrap;gap:.7rem 1.3rem;align-items:center;margin:1rem 0;font-size:.95rem}
+.songbook input[type=search]{flex:1;min-width:16rem;padding:.7rem 1rem;font-size:1.05rem;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--fg)}
+.songbook button{font:inherit;padding:.2rem .7rem;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.songbook button:hover{border-color:var(--ac)}#tr{display:inline-block;min-width:2.2em;text-align:center}
+.chips{margin:.5rem 0}
+.chip{display:inline-block;padding:.15rem .75rem;margin:.15rem .1rem;border:1px solid var(--bd);border-radius:2rem;background:var(--card);text-decoration:none;font-size:.85rem;color:var(--fg)!important}
+.chip.on,.chip:hover{background:var(--ac);border-color:var(--ac);color:#fff!important}
+.atts{margin:.6rem 0}.att{display:inline-block;margin:.2rem .4rem .2rem 0;padding:.3rem .85rem;border-radius:6px;background:var(--ac);color:#fff!important;text-decoration:none;font-size:.9rem}
+.att::before{content:"♪ "}.att.pdf::before{content:"▤ "}.att.mid,.att.midi{background:#2f6f4f}
+.songlist{list-style:none;padding:0;columns:19rem;column-gap:2rem}.songlist li{padding:.2rem 0;break-inside:avoid}
+.songlist small{color:var(--mut)}.songlist em{color:var(--mut);font-size:.8em}
+#count{color:var(--mut);font-size:.85rem}
+.song{font:600 15px/1.4 ui-monospace,"SF Mono",Menlo,Consolas,monospace;overflow-x:auto;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:1.2rem 1.4rem;tab-size:4;color:var(--fg)}
+.chords{color:var(--ac)}.section{color:var(--mut);font-weight:700}.nochords .chords{display:none}.tabbedby{margin:.1rem 0;color:var(--mut);font-size:.9rem}.nochords .chords{display:none}
+.pn{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem;font-size:.9rem}
+@media print{header,footer,.noprint,.atts,.chips{display:none!important}body{background:#fff!important;color:#000}.song{border:0;padding:0;background:none;color:#000}.chords{color:#000}}

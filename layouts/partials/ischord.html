@@ -1,0 +1,6 @@
+{{- /* Returns true when a line contains only chords (e.g. "  C   G/b  Am7"). */ -}}
+{{- $line := . -}}
+{{- $tok := `\(?(?:[A-G][#b]?(?:maj|ma|min|dim|aug|sus|add|m|M)?[0-9]*(?:sus[0-9]|add[0-9]+)?|[a-g][#b]?)?(?:/[A-Ga-g][#b]?[a-z]{0,3}[0-9]*)*\)?` -}}
+{{- $left := `^[\s\-–—|=.,+()]*(?:x?[0-9]+x?[\s\-–—|=.,+()]*)*$` -}}
+{{- $rest := replaceRE (printf `%s(?:[\s\-–—|=.,+]+|$)` $tok) "" (printf "%s " $line) -}}
+{{- return (and (strings.TrimSpace $line) (findRE `[A-Ga-g/]` $line) (findRE $left $rest) (not (findRE `^[\s\-–—|=.,+()0-9x]*$` $line)) | not | not) -}}

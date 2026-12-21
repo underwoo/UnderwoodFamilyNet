@@ -1,0 +1,12 @@
+{{- /* ```chords blocks: [Section] lines become headers; chord-only lines are wrapped so they can be coloured/transposed/hidden. */ -}}
+<pre id="song" class="song">
+{{- range split (strings.TrimRight "\n " .Inner) "\n" -}}
+{{- if findRE `^\s*\[[^\]]+\]\s*$` . -}}
+<span class="section">{{ . }}</span>
+{{ else if partial "ischord.html" . -}}
+<span class="chords" data-orig="{{ . }}">{{ . }}</span>
+{{ else -}}
+{{ . }}
+{{ end -}}
+{{- end -}}
+</pre>

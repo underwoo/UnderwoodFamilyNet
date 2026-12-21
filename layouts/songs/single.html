@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ $css := resources.Get "css/songbook.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<article class="songbook">
+<h1 class="song-title">{{ .Title }}</h1>
+{{ with .Params.artist }}<p class="artist">{{ . }}</p>{{ end }}
+{{ with .Params.tabbed_by }}<p class="tabbedby">Tabbed by {{ . }}</p>{{ end }}
+{{ with .Params.notes }}<p class="notes">{{ . }}</p>{{ end }}
+<p class="chips">{{ range .GetTerms "categories" }}<a class="chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
+{{ with .Resources }}<p class="atts">{{ range . }}{{ $ext := strings.TrimPrefix "." (lower (path.Ext .Name)) }}<a class="att {{ $ext }}" href="{{ .RelPermalink }}" {{ if eq $ext "pdf" }}target="_blank" rel="noopener"{{ end }}>{{ strings.TrimSuffix (path.Ext .Name) .Name }}</a>{{ end }}</p>{{ end }}
+<div class="tools noprint">
+ <span>Transpose <button id="down" aria-label="down">−</button><b id="tr">0</b><button id="up" aria-label="up">+</button></span>
+ <span>Size <button id="sm">A−</button><button id="lg">A+</button></span>
+ <label><input type="checkbox" id="showchords" checked> Chords</label>
+ <button onclick="print()">Print</button>
+</div>
+{{ .Content }}
+<nav class="pn noprint">
+{{ $s := (where .Site.RegularPages "Section" "songs").ByTitle }}{{ with $s.Next . }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+{{ with $s.Prev . }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+</nav>
+</article>
+{{ $js := resources.Get "js/song.js" | minify }}<script src="{{ $js.RelPermalink }}"></script>
+{{ end }}

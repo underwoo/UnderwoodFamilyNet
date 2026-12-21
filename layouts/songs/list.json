@@ -1,0 +1,9 @@
+{{- $out := slice -}}
+{{- range where .Site.RegularPages "Section" "songs" -}}
+  {{- $files := slice -}}{{- range .Resources -}}{{- $files = $files | append (strings.TrimPrefix "." (path.Ext .Name)) -}}{{- end -}}
+  {{- $lyrics := slice -}}
+  {{- range split (.RawContent | replaceRE "(?s)```tab.*?```" "") "\n" -}}{{- if not (or (partial "ischord.html" .) (findRE `^\s*\[[^\]]+\]\s*$` .)) -}}{{- $lyrics = $lyrics | append . -}}{{- end -}}{{- end -}}
+  {{- $x := delimit $lyrics " " | replaceRE "```[a-z]*" "" | lower | replaceRE `\s+` " " -}}
+  {{- $out = $out | append (dict "t" .Title "a" (.Params.artist | default "") "u" (printf "%s/" .File.ContentBaseName) "c" (.Params.categories | default slice) "f" $files "x" $x) -}}
+{{- end -}}
+{{- $out | jsonify -}}

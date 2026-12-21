@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $css := resources.Get "css/songbook.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<div class="songbook">
+<h1 class="song-title">{{ .Title }}</h1>
+{{ .Content }}
+<div class="search"><input id="q" type="search" placeholder="Search songs, artists, lyrics…" autocomplete="off">
+<label><input type="checkbox" id="media"> has sheet music / MIDI</label></div>
+<div id="cats" class="chips"></div><div id="count"></div>
+<ul id="list" class="songlist"></ul>
+</div>
+{{ $js := resources.Get "js/home.js" | minify }}<script id="homejs" data-index="index.json" src="{{ $js.RelPermalink }}"></script>
+{{ end }}

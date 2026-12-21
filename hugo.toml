@@ -6,6 +6,10 @@ relativeURLs = true
 enableRobotsTXT = true
 [taxonomies]
   category = "categories"
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+[pagination]
+  pagerSize = 20
 [params]
   colorScheme = "blowfish"
   defaultAppearance = "light"
@@ -17,7 +21,21 @@ enableRobotsTXT = true
     homepageImage = "img/biplane-dusk.png"
     disableHeroImageFilter = true
     showRecent = false
+  [params.article]
+    showReadingTime = false
+    showDate = false
+  [params.list]
+    showCards = false
   [params.author]
     name = "The Underwood Family"
     headline = "Folk music, family and history"
     bio = "Folk songs on 6 and 12 string acoustic guitars, North Central West Virginia."
+[menus]
+  [[menus.main]]
+    name = "The Fake Book"
+    pageRef = "songs"
+    weight = 10
+  [[menus.main]]
+    name = "Categories"
+    pageRef = "categories"
+    weight = 20
