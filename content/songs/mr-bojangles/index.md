@@ -10,11 +10,11 @@ categories: ["Ballads"]
 C-C-Am-C-C-C-Am-C
 
 [Verse 1]
-   C              /b               Am             C/g
+   C             C/b               Am             C/g
    I knew a man Bojangles and he’d dance for you
    F           G
    In worn out shoes
-         C             /b               Am         C/g
+         C            C/b               Am         C/g
    The silver hair, a ragged shirt and baggy pants
    F              G
    That old soft shoe
@@ -30,7 +30,7 @@ C-C-Am-C-C-C-Am-C
    Mister Bojangles
    Am     G
    Mister Bojangles
-   C   /b  Am C/g
+   C  C/b  Am C/g
    Dance
 
 [Verse 2]

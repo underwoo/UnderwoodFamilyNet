@@ -20,3 +20,14 @@ html.dark .songbook{--ac:rgb(var(--color-primary-400));--mut:rgb(var(--color-neu
 .chords{color:var(--ac)}.section{color:var(--mut);font-weight:700}.nochords .chords{display:none}.tabbedby{margin:.1rem 0;color:var(--mut);font-size:.9rem}.nochords .chords{display:none}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem;font-size:.9rem}
 @media print{header,footer,.noprint,.atts,.chips{display:none!important}body{background:#fff!important;color:#000}.song{border:0;padding:0;background:none;color:#000}.chords{color:#000}}
+
+.hint{color:var(--mut);font-size:.8rem}
+.ch{cursor:help;border-bottom:1px dotted transparent;border-radius:3px}.ch:hover,.ch:focus{background:rgb(var(--color-primary-500)/.18);border-bottom-color:var(--ac);outline:none}
+#chordpop{position:fixed;z-index:50;background:rgb(var(--color-neutral-50));color:rgb(var(--color-neutral-900));border:1px solid rgb(var(--color-neutral-300));border-radius:12px;padding:.6rem .8rem .5rem;box-shadow:0 10px 30px rgba(0,0,0,.28);text-align:center;font:600 14px system-ui,sans-serif}
+html.dark #chordpop{background:rgb(var(--color-neutral-800));color:rgb(var(--color-neutral-100));border-color:rgb(var(--color-neutral-600))}
+#chordpop[hidden]{display:none}#chordpop .cp-name{font-size:1.05rem;font-weight:800;margin-bottom:.1rem}
+#chordpop svg{display:block;margin:0 auto}#chordpop .dotnum{fill:rgb(var(--color-neutral-50))}html.dark #chordpop .dotnum{fill:rgb(var(--color-neutral-800))}
+#chordpop .cp-pager{display:flex;align-items:center;justify-content:center;gap:.7rem;margin-top:.2rem;font-weight:500;font-size:.85rem}
+#chordpop .cp-pager button{border:0;background:transparent;color:inherit;font-size:1.3rem;line-height:1;cursor:pointer;padding:0 .4rem}
+#chordpop .cp-note{max-width:11rem;font-weight:400;font-size:.75rem;opacity:.75;margin-top:.2rem}
+@media print{#chordpop{display:none!important}}
