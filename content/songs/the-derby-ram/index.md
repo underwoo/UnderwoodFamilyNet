@@ -3,6 +3,11 @@ title: "The Derby Ram"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Derby+Ram"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Derby+Ram"
 ---
 
 ```chords

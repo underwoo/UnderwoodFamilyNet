@@ -3,6 +3,11 @@ title: "Sinner Man"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Sinner+Man"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Sinner+Man"
 ---
 
 ```chords

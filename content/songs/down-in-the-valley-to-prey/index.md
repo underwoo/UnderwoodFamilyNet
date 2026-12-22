@@ -3,6 +3,11 @@ title: "Down in the Valley to Prey"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Down+in+the+Valley+to+Prey"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Down+in+the+Valley+to+Prey"
 ---
 
 ```chords

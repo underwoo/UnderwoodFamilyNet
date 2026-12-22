@@ -3,6 +3,11 @@ title: "Barbara Allen"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Barbara+Allen"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Barbara+Allen"
 ---
 
 ```chords

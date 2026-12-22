@@ -3,6 +3,11 @@ title: "Don’t Laugh At Me"
 artist: "Allen Shamblin/Steve Seskin"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Don%27t+Laugh+At+Me+Allen+Shamblin%2FSteve+Seskin"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Don%27t+Laugh+At+Me+Allen+Shamblin%2FSteve+Seskin"
 ---
 
 ```chords

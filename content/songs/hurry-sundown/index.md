@@ -3,6 +3,11 @@ title: "Hurry Sundown"
 artist: "Robinson/Harburg"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Hurry+Sundown+Robinson%2FHarburg"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Hurry+Sundown+Robinson%2FHarburg"
 ---
 
 ```chords

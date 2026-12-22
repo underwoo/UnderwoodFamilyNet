@@ -3,6 +3,11 @@ title: "Let the Lower Lights Be Burning"
 artist: "Philip P. Bliss 1838 - 1876"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Let+the+Lower+Lights+Be+Burning+Philip+P.+Bliss+1838+-+1876"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Let+the+Lower+Lights+Be+Burning+Philip+P.+Bliss+1838+-+1876"
 ---
 
 ```chords

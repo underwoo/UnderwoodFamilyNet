@@ -8,6 +8,7 @@
 {{ with .Params.notes }}<p class="notes">{{ . }}</p>{{ end }}
 <p class="chips">{{ range .GetTerms "categories" }}<a class="chip" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
 {{ with .Resources }}<p class="atts">{{ range . }}{{ $ext := strings.TrimPrefix "." (lower (path.Ext .Name)) }}<a class="att {{ $ext }}" href="{{ .RelPermalink }}" {{ if eq $ext "pdf" }}target="_blank" rel="noopener"{{ end }}>{{ strings.TrimSuffix (path.Ext .Name) .Name }}</a>{{ end }}</p>{{ end }}
+{{ with .Params.listen }}<p class="listen noprint"><span>Listen:</span>{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ end }}</p>{{ end }}
 <div class="tools noprint">
  <span>Transpose <button id="down" aria-label="down">−</button><b id="tr">0</b><button id="up" aria-label="up">+</button></span>
  <span>Size <button id="sm">A−</button><button id="lg">A+</button></span>

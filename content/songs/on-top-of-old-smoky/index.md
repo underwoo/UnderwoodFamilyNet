@@ -3,6 +3,11 @@ title: "On Top of Old Smoky"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=On+Top+of+Old+Smoky"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/On+Top+of+Old+Smoky"
 ---
 
 ```chords

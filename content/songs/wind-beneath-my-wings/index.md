@@ -3,6 +3,11 @@ title: "Wind Beneath My Wings"
 artist: "Larry Henley and Jeff Silbar"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wind+Beneath+My+Wings+Larry+Henley+and+Jeff+Silbar"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wind+Beneath+My+Wings+Larry+Henley+and+Jeff+Silbar"
 ---
 
 ```chords

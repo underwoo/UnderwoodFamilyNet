@@ -3,6 +3,11 @@ title: "When the River Meets the Sea"
 artist: "Paul Williams"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=When+the+River+Meets+the+Sea+Paul+Williams"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/When+the+River+Meets+the+Sea+Paul+Williams"
 ---
 
 ```chords

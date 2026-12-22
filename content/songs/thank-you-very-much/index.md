@@ -4,6 +4,11 @@ artist: "From the musical \"Scrooge\""
 tabbed_by: "David Underwood"
 categories: ["Show Tunes"]
 notes: "(1970) (Leslie Bricusse) Tom Jenkins"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Thank+You+Very+Much+From+the+musical+%22Scrooge%22"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Thank+You+Very+Much+From+the+musical+%22Scrooge%22"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Wedding Song (There is Love)"
 artist: "Noel Paul Stookey"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wedding+Song+%28There+is+Love%29+Noel+Paul+Stookey"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wedding+Song+%28There+is+Love%29+Noel+Paul+Stookey"
 ---
 
 ```chords

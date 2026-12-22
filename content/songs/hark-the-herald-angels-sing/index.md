@@ -3,6 +3,11 @@ title: "Hark the Herald Angels Sing"
 artist: "Charles Wesley"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Hark+the+Herald+Angels+Sing+Charles+Wesley"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Hark+the+Herald+Angels+Sing+Charles+Wesley"
 ---
 
 ```chords

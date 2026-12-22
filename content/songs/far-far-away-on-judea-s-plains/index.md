@@ -3,6 +3,11 @@ title: "Far, Far Away on Judea’s Plains"
 artist: "Mac¬far¬lane, 1869"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Far%2C+Far+Away+on+Judea%27s+Plains+Mac%C2%ACfar%C2%AClane"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Far%2C+Far+Away+on+Judea%27s+Plains+Mac%C2%ACfar%C2%AClane"
 ---
 
 ```chords

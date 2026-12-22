@@ -3,6 +3,11 @@ title: "The Kid"
 artist: "written by Buddy Mondlock"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Kid+written+by+Buddy+Mondlock"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Kid+written+by+Buddy+Mondlock"
 ---
 
 ```chords

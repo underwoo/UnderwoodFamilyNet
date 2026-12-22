@@ -3,6 +3,11 @@ title: "I Feel My Savior’s Love"
 artist: "Ralph Rogers, Jr, K. Newell Dayley"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Feel+My+Savior%27s+Love+Ralph+Rogers"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Feel+My+Savior%27s+Love+Ralph+Rogers"
 ---
 
 ```chords

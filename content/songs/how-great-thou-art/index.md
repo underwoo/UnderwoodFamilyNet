@@ -3,6 +3,11 @@ title: "How Great Thou Art"
 artist: "Stuart K. Hine"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=How+Great+Thou+Art+Stuart+K.+Hine"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/How+Great+Thou+Art+Stuart+K.+Hine"
 ---
 
 ```chords

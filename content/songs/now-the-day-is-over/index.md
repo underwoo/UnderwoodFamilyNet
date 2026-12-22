@@ -3,6 +3,11 @@ title: "Now the Day Is Over"
 artist: "Sadine Baring-Gould, Joseph Barnby"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Now+the+Day+Is+Over+Sadine+Baring-Gould"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Now+the+Day+Is+Over+Sadine+Baring-Gould"
 ---
 
 ```chords

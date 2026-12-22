@@ -4,6 +4,11 @@ artist: "John Newton"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
 notes: "Verse 3 and 5 of the lyrics are early additions, dating back from \"A Collection of Sacred Ballads\" (1790)."
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Amazing+Grace+John+Newton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Amazing+Grace+John+Newton"
 ---
 
 ```chords

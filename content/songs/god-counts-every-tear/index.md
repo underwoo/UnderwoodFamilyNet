@@ -3,6 +3,11 @@ title: "God Counts Every Tear"
 artist: "Orrin G. Hatch, Janice Kapp Perry"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=God+Counts+Every+Tear+Orrin+G.+Hatch"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/God+Counts+Every+Tear+Orrin+G.+Hatch"
 ---
 
 ```chords

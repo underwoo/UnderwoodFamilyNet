@@ -3,6 +3,11 @@ title: "Waltzing Matilda"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Waltzing+Matilda"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Waltzing+Matilda"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Kum Ba Ya"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Kum+Ba+Ya"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Kum+Ba+Ya"
 ---
 
 ```chords

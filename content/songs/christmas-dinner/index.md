@@ -3,6 +3,11 @@ title: "Christmas Dinner"
 artist: "A Poem by Shel Silverstein"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Christmas+Dinner+A+Poem+by+Shel+Silverstein"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Christmas+Dinner+A+Poem+by+Shel+Silverstein"
 ---
 
 ```chords

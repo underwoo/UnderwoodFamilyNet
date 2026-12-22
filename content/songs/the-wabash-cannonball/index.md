@@ -3,6 +3,11 @@ title: "The Wabash Cannonball"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Wabash+Cannonball"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Wabash+Cannonball"
 ---
 
 ```chords

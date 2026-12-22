@@ -3,6 +3,11 @@ title: "You’ve Got a Friend"
 artist: "Allen Shamblin/Steve Seskin"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=You%27ve+Got+a+Friend+Allen+Shamblin%2FSteve+Seskin"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/You%27ve+Got+a+Friend+Allen+Shamblin%2FSteve+Seskin"
 ---
 
 ```chords

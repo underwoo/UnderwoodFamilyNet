@@ -2,6 +2,11 @@
 title: "On Top of Spaghetti"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=On+Top+of+Spaghetti"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/On+Top+of+Spaghetti"
 ---
 
 ```chords

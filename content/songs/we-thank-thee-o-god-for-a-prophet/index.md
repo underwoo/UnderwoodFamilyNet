@@ -3,6 +3,11 @@ title: "We Thank Thee, O God, For a Prophet"
 artist: "William Fowler, Caroline Sheridan Norton"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=We+Thank+Thee%2C+O+God%2C+For+a+Prophet+William+Fowler"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/We+Thank+Thee%2C+O+God%2C+For+a+Prophet+William+Fowler"
 ---
 
 ```chords

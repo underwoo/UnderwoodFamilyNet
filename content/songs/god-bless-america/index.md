@@ -3,6 +3,11 @@ title: "God Bless America"
 artist: "Irving Berlin"
 tabbed_by: "David Underwood"
 categories: ["Patriotic"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=God+Bless+America+Irving+Berlin"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/God+Bless+America+Irving+Berlin"
 ---
 
 ```chords

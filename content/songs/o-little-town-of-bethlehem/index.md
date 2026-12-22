@@ -3,6 +3,11 @@ title: "O Little Town of Bethlehem"
 artist: "Phill¬ips Brooks, 1867"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=O+Little+Town+of+Bethlehem+Phill%C2%ACips+Brooks"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/O+Little+Town+of+Bethlehem+Phill%C2%ACips+Brooks"
 ---
 
 ```chords

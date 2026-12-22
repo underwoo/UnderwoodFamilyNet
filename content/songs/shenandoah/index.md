@@ -3,6 +3,11 @@ title: "Shenandoah"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Shenandoah"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Shenandoah"
 ---
 
 ```chords

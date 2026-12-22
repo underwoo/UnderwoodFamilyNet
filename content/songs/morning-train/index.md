@@ -3,6 +3,11 @@ title: "Morning Train"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Morning+Train"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Morning+Train"
 ---
 
 ```chords

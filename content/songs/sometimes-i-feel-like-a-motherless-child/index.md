@@ -3,6 +3,11 @@ title: "Sometimes I feel Like a Motherless Child"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Sometimes+I+feel+Like+a+Motherless+Child"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Sometimes+I+feel+Like+a+Motherless+Child"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Years May Come"
 artist: "André Popp, Jean Claude Fisherman"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Years+May+Come+Andr%C3%A9+Popp"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Years+May+Come+Andr%C3%A9+Popp"
 ---
 
 ```chords

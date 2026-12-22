@@ -3,6 +3,11 @@ title: "Make Believe Town"
 artist: "Yarrow/Mezzetti"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Make+Believe+Town+Yarrow%2FMezzetti"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Make+Believe+Town+Yarrow%2FMezzetti"
 ---
 
 ```chords

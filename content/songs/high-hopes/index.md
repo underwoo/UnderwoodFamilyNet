@@ -4,6 +4,11 @@ artist: "Words & Music by Sammy Cahn & Jimmy Van Heusen"
 tabbed_by: "David Underwood"
 categories: ["Show Tunes"]
 notes: "Recorded by Frank Sinatra, 1961 From the 1959 movie \"Hole In The Head\" (Academy Award Winner, Best Song)"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=High+Hopes+Words+%26+Music+by+Sammy+Cahn+%26+Jimmy+Van+Heusen"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/High+Hopes+Words+%26+Music+by+Sammy+Cahn+%26+Jimmy+Van+Heusen"
 ---
 
 ```chords

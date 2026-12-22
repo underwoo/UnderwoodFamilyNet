@@ -3,6 +3,11 @@ title: "Don’t Think Twice, It’s All Right"
 artist: "Bob Dylan"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Don%27t+Think+Twice%2C+It%27s+All+Right+Bob+Dylan"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Don%27t+Think+Twice%2C+It%27s+All+Right+Bob+Dylan"
 ---
 
 ```chords

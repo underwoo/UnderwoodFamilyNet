@@ -3,6 +3,11 @@ title: "Frankie and Johnnie"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Frankie+and+Johnnie"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Frankie+and+Johnnie"
 ---
 
 ```chords

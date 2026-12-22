@@ -3,6 +3,11 @@ title: "The Rooster Song"
 artist: "Unknown"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Rooster+Song+Unknown"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Rooster+Song+Unknown"
 ---
 
 ```chords

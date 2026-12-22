@@ -3,6 +3,11 @@ title: "The Twelve Days of Christmas"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Twelve+Days+of+Christmas"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Twelve+Days+of+Christmas"
 ---
 
 ```chords

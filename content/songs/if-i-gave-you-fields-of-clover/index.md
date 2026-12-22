@@ -2,6 +2,11 @@
 title: "If I Gave you Fields of Clover"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=If+I+Gave+you+Fields+of+Clover"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/If+I+Gave+you+Fields+of+Clover"
 ---
 
 ```chords

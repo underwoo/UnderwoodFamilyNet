@@ -3,6 +3,11 @@ title: "The Spirit of God"
 artist: "William W. Phelps"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Spirit+of+God+William+W.+Phelps"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Spirit+of+God+William+W.+Phelps"
 ---
 
 ```chords

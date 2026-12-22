@@ -3,6 +3,11 @@ title: "Leather Wing Bat"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Leather+Wing+Bat"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Leather+Wing+Bat"
 ---
 
 ```chords

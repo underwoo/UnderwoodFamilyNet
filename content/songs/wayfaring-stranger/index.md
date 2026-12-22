@@ -3,6 +3,11 @@ title: "Wayfaring Stranger"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wayfaring+Stranger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wayfaring+Stranger"
 ---
 
 ```chords

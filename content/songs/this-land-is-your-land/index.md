@@ -3,6 +3,11 @@ title: "This Land is Your Land"
 artist: "Woody Guthrie"
 tabbed_by: "David Underwood"
 categories: ["Patriotic"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=This+Land+is+Your+Land+Woody+Guthrie"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/This+Land+is+Your+Land+Woody+Guthrie"
 ---
 
 ```chords

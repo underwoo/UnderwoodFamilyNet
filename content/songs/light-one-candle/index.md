@@ -3,6 +3,11 @@ title: "Light One Candle"
 artist: "Peter Yarrow"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Light+One+Candle+Peter+Yarrow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Light+One+Candle+Peter+Yarrow"
 ---
 
 ```chords

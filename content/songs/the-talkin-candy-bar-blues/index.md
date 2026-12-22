@@ -3,6 +3,11 @@ title: "The Talkin’ Candy Bar Blues"
 artist: "Paul Stookey"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Talkin%27+Candy+Bar+Blues+Paul+Stookey"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Talkin%27+Candy+Bar+Blues+Paul+Stookey"
 ---
 
 ```chords

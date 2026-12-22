@@ -3,6 +3,11 @@ title: "Gentle on My Mind"
 artist: "John Hartford"
 tabbed_by: "David Underwood"
 categories: ["Love", "Wandering"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Gentle+on+My+Mind+John+Hartford"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Gentle+on+My+Mind+John+Hartford"
 ---
 
 ```chords

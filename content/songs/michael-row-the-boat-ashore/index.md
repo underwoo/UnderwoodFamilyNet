@@ -3,6 +3,11 @@ title: "Michael, Row the Boat Ashore"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Michael%2C+Row+the+Boat+Ashore"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Michael%2C+Row+the+Boat+Ashore"
 ---
 
 ```chords

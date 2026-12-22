@@ -3,6 +3,11 @@ title: "Caledonia"
 artist: "Dougie Maclean"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Caledonia+Dougie+Maclean"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Caledonia+Dougie+Maclean"
 ---
 
 ```chords

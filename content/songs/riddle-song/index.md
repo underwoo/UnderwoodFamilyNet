@@ -3,6 +3,11 @@ title: "Riddle Song"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Riddle+Song"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Riddle+Song"
 ---
 
 ```chords

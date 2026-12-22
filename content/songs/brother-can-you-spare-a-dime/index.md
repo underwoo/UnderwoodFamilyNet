@@ -3,6 +3,11 @@ title: "Brother, Can You Spare a Dime"
 artist: "Yip Harburg, Jay Gorney"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Brother%2C+Can+You+Spare+a+Dime+Yip+Harburg"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Brother%2C+Can+You+Spare+a+Dime+Yip+Harburg"
 ---
 
 ```chords

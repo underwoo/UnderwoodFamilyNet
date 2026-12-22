@@ -3,6 +3,11 @@ title: "Tie Me Kangaroo Down Sport"
 artist: "Rolf Harris"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Tie+Me+Kangaroo+Down+Sport+Rolf+Harris"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Tie+Me+Kangaroo+Down+Sport+Rolf+Harris"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "San Francisco Bay Blues"
 artist: "Jesse Fuller"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=San+Francisco+Bay+Blues+Jesse+Fuller"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/San+Francisco+Bay+Blues+Jesse+Fuller"
 ---
 
 ```chords

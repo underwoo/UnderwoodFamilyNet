@@ -3,6 +3,11 @@ title: "The Peace Carol"
 artist: "Bob Beers"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Peace+Carol+Bob+Beers"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Peace+Carol+Bob+Beers"
 ---
 
 ```chords

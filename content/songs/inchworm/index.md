@@ -3,6 +3,11 @@ title: "Inchworm"
 artist: "Frank Loesser"
 tabbed_by: "David Underwood"
 categories: ["Children", "Show Tunes"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Inchworm+Frank+Loesser"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Inchworm+Frank+Loesser"
 ---
 
 ```chords

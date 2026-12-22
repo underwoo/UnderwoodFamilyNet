@@ -3,6 +3,11 @@ title: "Wasn’t That a Time"
 artist: "Lee Hays"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wasn%27t+That+a+Time+Lee+Hays"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wasn%27t+That+a+Time+Lee+Hays"
 ---
 
 ```chords

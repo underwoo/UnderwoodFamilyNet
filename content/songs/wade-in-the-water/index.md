@@ -3,6 +3,11 @@ title: "Wade In the Water"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wade+In+the+Water"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wade+In+the+Water"
 ---
 
 ```chords

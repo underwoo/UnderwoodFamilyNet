@@ -3,6 +3,11 @@ title: "A’ Soalin"
 artist: "Paul Stookey, Tracy Batteast, Elena Mezett"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=A%27+Soalin+Paul+Stookey"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/A%27+Soalin+Paul+Stookey"
 ---
 
 ```chords

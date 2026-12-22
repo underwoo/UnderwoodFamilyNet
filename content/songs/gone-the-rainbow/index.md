@@ -4,6 +4,11 @@ artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love"]
 notes: "Capo 2nd fret"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Gone+the+Rainbow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Gone+the+Rainbow"
 ---
 
 ```chords

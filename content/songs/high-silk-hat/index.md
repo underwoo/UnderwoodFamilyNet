@@ -2,6 +2,11 @@
 title: "High Silk Hat"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=High+Silk+Hat"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/High+Silk+Hat"
 ---
 
 ```chords

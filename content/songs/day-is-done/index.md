@@ -3,6 +3,11 @@ title: "Day is Done"
 artist: "Peter Yarrow"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Day+is+Done+Peter+Yarrow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Day+is+Done+Peter+Yarrow"
 ---
 
 ```chords

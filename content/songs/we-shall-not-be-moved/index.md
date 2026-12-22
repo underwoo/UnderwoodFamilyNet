@@ -3,6 +3,11 @@ title: "We Shall Not be Moved"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Protest", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=We+Shall+Not+be+Moved"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/We+Shall+Not+be+Moved"
 ---
 
 ```chords

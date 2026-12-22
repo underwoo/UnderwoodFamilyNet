@@ -4,6 +4,11 @@ artist: "Joseph Brackett, Jr., 1848."
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
 notes: "Verses 2-3 added later"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Simple+Gifts+Joseph+Brackett"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Simple+Gifts+Joseph+Brackett"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Scarbourgh Fair"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Scarbourgh+Fair"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Scarbourgh+Fair"
 ---
 
 ```chords

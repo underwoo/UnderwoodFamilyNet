@@ -3,6 +3,11 @@ title: "I’m My Own Grandpaw"
 artist: "Dwight Latham and Moe Jaffe"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I%27m+My+Own+Grandpaw+Dwight+Latham+and+Moe+Jaffe"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I%27m+My+Own+Grandpaw+Dwight+Latham+and+Moe+Jaffe"
 ---
 
 ```chords

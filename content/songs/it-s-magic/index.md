@@ -3,6 +3,11 @@ title: "It's Magic"
 artist: "Tim Bays / Dave Allen"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Love", "Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=It%27s+Magic+Tim+Bays+%2F+Dave+Allen"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/It%27s+Magic+Tim+Bays+%2F+Dave+Allen"
 ---
 
 ```chords

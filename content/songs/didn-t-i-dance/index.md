@@ -3,6 +3,11 @@ title: "Didn’t I Dance"
 artist: "Lori Holland"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Didn%27t+I+Dance+Lori+Holland"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Didn%27t+I+Dance+Lori+Holland"
 ---
 
 ```chords

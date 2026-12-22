@@ -3,6 +3,11 @@ title: "The Bear Song"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Bear+Song"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Bear+Song"
 ---
 
 ```chords

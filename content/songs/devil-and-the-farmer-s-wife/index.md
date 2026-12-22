@@ -3,6 +3,11 @@ title: "Devil and the Farmer’s Wife"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Devil+and+the+Farmer%27s+Wife"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Devil+and+the+Farmer%27s+Wife"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Less of Me"
 artist: "Glen Campbell"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Less+of+Me+Glen+Campbell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Less+of+Me+Glen+Campbell"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Because He Lives"
 artist: "Bill and Gloria Gaither"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Because+He+Lives+Bill+and+Gloria+Gaither"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Because+He+Lives+Bill+and+Gloria+Gaither"
 ---
 
 ```chords

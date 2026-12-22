@@ -3,6 +3,11 @@ title: "Deck the Halls"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Deck+the+Halls"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Deck+the+Halls"
 ---
 
 ```chords

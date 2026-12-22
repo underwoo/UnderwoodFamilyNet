@@ -3,6 +3,11 @@ title: "The Fox"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Children", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Fox"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Fox"
 ---
 
 ```chords

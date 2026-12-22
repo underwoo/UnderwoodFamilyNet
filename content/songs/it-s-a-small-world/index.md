@@ -3,6 +3,11 @@ title: "IT'S A SMALL WORLD"
 artist: "Sherman and Sherman"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=IT%27S+A+SMALL+WORLD+Sherman+and+Sherman"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/IT%27S+A+SMALL+WORLD+Sherman+and+Sherman"
 ---
 
 ```chords

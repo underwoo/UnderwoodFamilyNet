@@ -3,6 +3,11 @@ title: "Guantanamera"
 artist: "Jose Marti Hesto Angulo, Pete Seeger"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Guantanamera+Jose+Marti+Hesto+Angulo"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Guantanamera+Jose+Marti+Hesto+Angulo"
 ---
 
 ```chords

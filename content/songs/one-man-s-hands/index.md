@@ -4,6 +4,11 @@ artist: "Music: Pete Seeger"
 tabbed_by: "David Underwood"
 categories: ["Protest", "Miscellaneous"]
 notes: "Lyrics: Alex Comfort"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=One+Man%27s+Hands+Music%3A+Pete+Seeger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/One+Man%27s+Hands+Music%3A+Pete+Seeger"
 ---
 
 ```chords

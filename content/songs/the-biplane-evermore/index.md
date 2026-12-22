@@ -3,6 +3,11 @@ title: "The Biplane Evermore"
 artist: "Martin Cooper"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Biplane+Evermore+Martin+Cooper"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Biplane+Evermore+Martin+Cooper"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Frosty the Snowman"
 artist: "Steve Nelson and Jack Rollins"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Frosty+the+Snowman+Steve+Nelson+and+Jack+Rollins"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Frosty+the+Snowman+Steve+Nelson+and+Jack+Rollins"
 ---
 
 ```chords

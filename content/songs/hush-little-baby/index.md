@@ -3,6 +3,11 @@ title: "Hush Little Baby"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Children", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Hush+Little+Baby"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Hush+Little+Baby"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "The Three Legged Man"
 artist: "Shell Silverstein"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Three+Legged+Man+Shell+Silverstein"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Three+Legged+Man+Shell+Silverstein"
 ---
 
 ```chords

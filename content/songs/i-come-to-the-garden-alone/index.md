@@ -3,6 +3,11 @@ title: "I Come to the Garden Alone"
 artist: "C. Austin Miles"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Come+to+the+Garden+Alone+C.+Austin+Miles"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Come+to+the+Garden+Alone+C.+Austin+Miles"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Hole in the Bottom of the Sea"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Hole+in+the+Bottom+of+the+Sea"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Hole+in+the+Bottom+of+the+Sea"
 ---
 
 ```chords

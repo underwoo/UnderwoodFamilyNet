@@ -3,6 +3,11 @@ title: "Down In the Valley"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Down+In+the+Valley"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Down+In+the+Valley"
 ---
 
 ```chords

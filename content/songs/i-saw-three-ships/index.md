@@ -3,6 +3,11 @@ title: "I Saw Three Ships"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Saw+Three+Ships"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Saw+Three+Ships"
 ---
 
 ```chords

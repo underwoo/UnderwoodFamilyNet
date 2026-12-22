@@ -3,6 +3,11 @@ title: "My Mame is Morgan"
 artist: "Mitchell Trio"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=My+Mame+is+Morgan+Mitchell+Trio"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/My+Mame+is+Morgan+Mitchell+Trio"
 ---
 
 ```chords

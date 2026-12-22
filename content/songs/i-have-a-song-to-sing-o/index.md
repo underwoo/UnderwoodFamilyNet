@@ -4,6 +4,11 @@ artist: "From The Yeomen of the Guard"
 tabbed_by: "David Underwood"
 categories: ["Children", "Show Tunes"]
 notes: "W.S. Gilbert and Sir Arthur Sullivan"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Have+A+Song+To+Sing%2C+O+From+The+Yeomen+of+the+Guard"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Have+A+Song+To+Sing%2C+O+From+The+Yeomen+of+the+Guard"
 ---
 
 ```chords

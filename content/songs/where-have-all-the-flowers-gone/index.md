@@ -3,6 +3,11 @@ title: "Where Have All the Flowers Gone"
 artist: "Pete Seeger"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Where+Have+All+the+Flowers+Gone+Pete+Seeger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Where+Have+All+the+Flowers+Gone+Pete+Seeger"
 ---
 
 ```chords

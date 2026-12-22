@@ -3,6 +3,11 @@ title: "The Night They Drove Old Dixie Down"
 artist: "J.R. Robertson"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Protest", "War"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Night+They+Drove+Old+Dixie+Down+J.R.+Robertson"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Night+They+Drove+Old+Dixie+Down+J.R.+Robertson"
 ---
 
 ```chords

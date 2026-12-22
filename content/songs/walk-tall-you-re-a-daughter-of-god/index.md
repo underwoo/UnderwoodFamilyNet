@@ -3,6 +3,11 @@ title: "Walk Tall, You’re a Daughter of God"
 artist: "Jamie Glenn"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Walk+Tall%2C+You%27re+a+Daughter+of+God+Jamie+Glenn"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Walk+Tall%2C+You%27re+a+Daughter+of+God+Jamie+Glenn"
 ---
 
 ```chords

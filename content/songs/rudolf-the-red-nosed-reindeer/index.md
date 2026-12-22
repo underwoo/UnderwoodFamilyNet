@@ -4,6 +4,11 @@ artist: "Poem by Robert May"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
 notes: "Music by Johnny Marks"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Rudolf+the+Red-Nosed+Reindeer+Poem+by+Robert+May"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Rudolf+the+Red-Nosed+Reindeer+Poem+by+Robert+May"
 ---
 
 ```chords

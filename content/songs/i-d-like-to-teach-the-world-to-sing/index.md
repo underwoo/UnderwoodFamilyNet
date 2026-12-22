@@ -3,6 +3,11 @@ title: "I’d Like to Teach the World to Sing"
 artist: "Lea Salonga"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I%27d+Like+to+Teach+the+World+to+Sing+Lea+Salonga"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I%27d+Like+to+Teach+the+World+to+Sing+Lea+Salonga"
 ---
 
 ```chords

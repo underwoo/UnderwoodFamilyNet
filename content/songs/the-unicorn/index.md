@@ -3,6 +3,11 @@ title: "The Unicorn"
 artist: "A Poem by Shel Silverstein"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Unicorn+A+Poem+by+Shel+Silverstein"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Unicorn+A+Poem+by+Shel+Silverstein"
 ---
 
 ```chords

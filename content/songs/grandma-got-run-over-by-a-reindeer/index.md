@@ -3,6 +3,11 @@ title: "Grandma Got Run Over by a Reindeer"
 artist: "Randy Brooks"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Grandma+Got+Run+Over+by+a+Reindeer+Randy+Brooks"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Grandma+Got+Run+Over+by+a+Reindeer+Randy+Brooks"
 ---
 
 ```chords

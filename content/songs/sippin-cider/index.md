@@ -3,6 +3,11 @@ title: "Sippin’ Cider"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Sippin%27+Cider"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Sippin%27+Cider"
 ---
 
 ```chords

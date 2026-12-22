@@ -3,6 +3,11 @@ title: "I Know an Old Lady Who Swallowed a Fly"
 artist: "Rose Bonne and Alan Mills"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Know+an+Old+Lady+Who+Swallowed+a+Fly+Rose+Bonne+and+Alan+Mills"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Know+an+Old+Lady+Who+Swallowed+a+Fly+Rose+Bonne+and+Alan+Mills"
 ---
 
 ```chords

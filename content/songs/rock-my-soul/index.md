@@ -3,6 +3,11 @@ title: "Rock My Soul"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Rock+My+Soul"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Rock+My+Soul"
 ---
 
 ```chords

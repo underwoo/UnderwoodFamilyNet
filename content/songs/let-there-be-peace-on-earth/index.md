@@ -3,6 +3,11 @@ title: "Let There Be Peace On Earth"
 artist: "Jill Jackson, Sy Miller"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Let+There+Be+Peace+On+Earth+Jill+Jackson"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Let+There+Be+Peace+On+Earth+Jill+Jackson"
 ---
 
 ```chords

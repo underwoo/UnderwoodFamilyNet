@@ -3,6 +3,11 @@ title: "Black Velvet Band"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Black+Velvet+Band"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Black+Velvet+Band"
 ---
 
 ```chords

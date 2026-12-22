@@ -3,6 +3,11 @@ title: "Ode To the Little Brown Shack"
 artist: "Billy Ed Wheeler"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Ode+To+the+Little+Brown+Shack+Billy+Ed+Wheeler"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Ode+To+the+Little+Brown+Shack+Billy+Ed+Wheeler"
 ---
 
 ```chords

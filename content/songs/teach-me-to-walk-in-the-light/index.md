@@ -3,6 +3,11 @@ title: "Teach Me to Walk in the Light"
 artist: "Clara W. McMasters"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Teach+Me+to+Walk+in+the+Light+Clara+W.+McMasters"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Teach+Me+to+Walk+in+the+Light+Clara+W.+McMasters"
 ---
 
 ```chords

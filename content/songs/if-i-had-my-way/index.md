@@ -3,6 +3,11 @@ title: "If I Had My Way"
 artist: "Rev. Gary Davis"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=If+I+Had+My+Way+Rev.+Gary+Davis"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/If+I+Had+My+Way+Rev.+Gary+Davis"
 ---
 
 ```chords

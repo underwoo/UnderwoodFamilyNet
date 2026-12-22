@@ -3,6 +3,11 @@ title: "Three Jolly Coachmen"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Three+Jolly+Coachmen"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Three+Jolly+Coachmen"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Crooked Little Man"
 artist: "Bowers, Sennett, Madden"
 tabbed_by: "David Underwood"
 categories: ["Children", "Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Crooked+Little+Man+Bowers"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Crooked+Little+Man+Bowers"
 ---
 
 ```chords

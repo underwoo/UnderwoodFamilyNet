@@ -3,6 +3,11 @@ title: "Garden Song"
 artist: "Dave Mallet"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Garden+Song+Dave+Mallet"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Garden+Song+Dave+Mallet"
 ---
 
 ```chords

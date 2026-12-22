@@ -3,6 +3,11 @@ title: "Silent Night"
 artist: "Joseph Mohr, Franz X. Gruber"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Silent+Night+Joseph+Mohr"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Silent+Night+Joseph+Mohr"
 ---
 
 ```chords

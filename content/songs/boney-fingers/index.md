@@ -3,6 +3,11 @@ title: "Boney Fingers"
 artist: "Hoyt Axton"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Boney+Fingers+Hoyt+Axton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Boney+Fingers+Hoyt+Axton"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "The Night Before Christmas"
 artist: "Poem Clement Clarke Moore"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Night+Before+Christmas+Poem+Clement+Clarke+Moore"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Night+Before+Christmas+Poem+Clement+Clarke+Moore"
 ---
 
 ```chords

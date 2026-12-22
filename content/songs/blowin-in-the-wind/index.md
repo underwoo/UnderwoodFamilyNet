@@ -3,6 +3,11 @@ title: "Blowin’ In the Wind"
 artist: "Bob Dylan"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Blowin%27+In+the+Wind+Bob+Dylan"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Blowin%27+In+the+Wind+Bob+Dylan"
 ---
 
 ```chords

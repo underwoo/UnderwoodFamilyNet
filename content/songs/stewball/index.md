@@ -3,6 +3,11 @@ title: "Stewball"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Stewball"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Stewball"
 ---
 
 ```chords

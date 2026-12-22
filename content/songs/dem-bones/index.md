@@ -3,6 +3,11 @@ title: "Dem Bones"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Dem+Bones"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Dem+Bones"
 ---
 
 ```chords

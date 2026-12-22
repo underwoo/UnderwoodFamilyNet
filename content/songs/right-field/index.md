@@ -3,6 +3,11 @@ title: "Right Field"
 artist: "Willie Welch"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Right+Field+Willie+Welch"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Right+Field+Willie+Welch"
 ---
 
 ```chords

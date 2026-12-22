@@ -3,6 +3,11 @@ title: "A Poor Wafaring Man of Grief"
 artist: "James Montgomery, George Coles"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=A+Poor+Wafaring+Man+of+Grief+James+Montgomery"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/A+Poor+Wafaring+Man+of+Grief+James+Montgomery"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Forest Lawn"
 artist: "Tom Paxton"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Forest+Lawn+Tom+Paxton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Forest+Lawn+Tom+Paxton"
 ---
 
 ```chords

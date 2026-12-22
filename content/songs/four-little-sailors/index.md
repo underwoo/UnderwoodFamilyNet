@@ -3,6 +3,11 @@ title: "Four Little Sailors"
 artist: "Bill Staines"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Four+Little+Sailors+Bill+Staines"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Four+Little+Sailors+Bill+Staines"
 ---
 
 ```chords

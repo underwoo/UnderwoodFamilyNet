@@ -3,6 +3,11 @@ title: "Oh, Come, All Ye Faithful"
 artist: "John F. Wade, cir¬ca 1743"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Oh%2C+Come%2C+All+Ye+Faithful+John+F.+Wade"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Oh%2C+Come%2C+All+Ye+Faithful+John+F.+Wade"
 ---
 
 ```chords

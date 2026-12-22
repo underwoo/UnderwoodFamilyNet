@@ -3,6 +3,11 @@ title: "We Wish You a Merry Christmas"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=We+Wish+You+a+Merry+Christmas"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/We+Wish+You+a+Merry+Christmas"
 ---
 
 ```chords

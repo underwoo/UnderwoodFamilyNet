@@ -3,6 +3,11 @@ title: "To Morrow"
 artist: "Bob Gibson"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=To+Morrow+Bob+Gibson"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/To+Morrow+Bob+Gibson"
 ---
 
 ```chords

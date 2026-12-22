@@ -3,6 +3,11 @@ title: "Two Brothers"
 artist: "Irving Gordon"
 tabbed_by: "David Underwood"
 categories: ["War"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Two+Brothers+Irving+Gordon"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Two+Brothers+Irving+Gordon"
 ---
 
 ```chords

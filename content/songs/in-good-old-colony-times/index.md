@@ -3,6 +3,11 @@ title: "In Good Old Colony Times"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=In+Good+Old+Colony+Times"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/In+Good+Old+Colony+Times"
 ---
 
 ```chords

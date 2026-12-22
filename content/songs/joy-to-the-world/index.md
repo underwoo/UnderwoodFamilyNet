@@ -3,6 +3,11 @@ title: "Joy to the World"
 artist: "Isaac Watts"
 tabbed_by: "David Underwood"
 categories: ["Christmas"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Joy+to+the+World+Isaac+Watts"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Joy+to+the+World+Isaac+Watts"
 ---
 
 ```chords

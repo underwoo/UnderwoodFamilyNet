@@ -3,6 +3,11 @@ title: "The Rainbow Connection"
 artist: "Kenny Ascher and Paul Williams"
 tabbed_by: "David Underwood"
 categories: ["Children", "Show Tunes"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Rainbow+Connection+Kenny+Ascher+and+Paul+Williams"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Rainbow+Connection+Kenny+Ascher+and+Paul+Williams"
 ---
 
 ```chords

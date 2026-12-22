@@ -2,6 +2,11 @@
 title: "Ghost Riders in the Sky"
 artist: "Stan Jones"
 tabbed_by: "David Underwood"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Ghost+Riders+in+the+Sky+Stan+Jones"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Ghost+Riders+in+the+Sky+Stan+Jones"
 ---
 
 ```chords

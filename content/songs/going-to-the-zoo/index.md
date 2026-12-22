@@ -3,6 +3,11 @@ title: "Going to the Zoo"
 artist: "Tom Paxton"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Going+to+the+Zoo+Tom+Paxton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Going+to+the+Zoo+Tom+Paxton"
 ---
 
 ```chords

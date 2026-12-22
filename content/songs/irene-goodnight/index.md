@@ -3,6 +3,11 @@ title: "Irene, Goodnight"
 artist: "Leadbelly"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Irene%2C+Goodnight+Leadbelly"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Irene%2C+Goodnight+Leadbelly"
 ---
 
 ```chords

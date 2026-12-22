@@ -3,6 +3,11 @@ title: "Jesus Loves Me"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Jesus+Loves+Me"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Jesus+Loves+Me"
 ---
 
 ```chords

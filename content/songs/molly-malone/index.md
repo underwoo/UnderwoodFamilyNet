@@ -2,6 +2,11 @@
 title: "Molly Malone"
 artist: "Traditional"
 tabbed_by: "David Underwood"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Molly+Malone"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Molly+Malone"
 ---
 
 ```chords

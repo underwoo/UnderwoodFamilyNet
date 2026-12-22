@@ -3,6 +3,11 @@ title: "What Have They Done to the Rain"
 artist: "Melvina Reynolds"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=What+Have+They+Done+to+the+Rain+Melvina+Reynolds"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/What+Have+They+Done+to+the+Rain+Melvina+Reynolds"
 ---
 
 ```chords

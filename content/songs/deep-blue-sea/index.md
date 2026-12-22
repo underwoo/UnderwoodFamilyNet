@@ -3,6 +3,11 @@ title: "Deep Blue Sea"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Deep+Blue+Sea"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Deep+Blue+Sea"
 ---
 
 ```chords

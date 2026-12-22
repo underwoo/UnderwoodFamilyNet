@@ -3,6 +3,11 @@ title: "I’ve Been Working on the Railroad"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Children", "Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I%27ve+Been+Working+on+the+Railroad"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I%27ve+Been+Working+on+the+Railroad"
 ---
 
 ```chords

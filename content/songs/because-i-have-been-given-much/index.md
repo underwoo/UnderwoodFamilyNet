@@ -3,6 +3,11 @@ title: "Because I Have Been Given Much"
 artist: "Grace Noll Crowell, Philip Landgrave"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Because+I+Have+Been+Given+Much+Grace+Noll+Crowell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Because+I+Have+Been+Given+Much+Grace+Noll+Crowell"
 ---
 
 ```chords

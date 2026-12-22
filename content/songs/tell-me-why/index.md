@@ -3,6 +3,11 @@ title: "Tell Me Why"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Tell+Me+Why"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Tell+Me+Why"
 ---
 
 ```chords

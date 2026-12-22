@@ -3,6 +3,11 @@ title: "Children Go Where I Send Thee"
 artist: "DeCormier/Stookey/Yarrow/Traversk"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Children+Go+Where+I+Send+Thee+DeCormier%2FStookey%2FYarrow%2FTraversk"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Children+Go+Where+I+Send+Thee+DeCormier%2FStookey%2FYarrow%2FTraversk"
 ---
 
 ```chords

@@ -4,6 +4,11 @@ artist: "Charles Sandage"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
 notes: "From the Singing of Grandpa Jones I have not yet decided on a key so I have given the Chords in I, IV, V format Grandpa Jones does the song in the key of A so the corresponding chords would be: I - A IV - D V - E"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Neighbors+Charles+Sandage"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Neighbors+Charles+Sandage"
 ---
 
 ```chords

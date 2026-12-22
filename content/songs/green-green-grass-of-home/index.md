@@ -3,6 +3,11 @@ title: "Green, Green Grass of Home"
 artist: "Curly Putman"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Green%2C+Green+Grass+of+Home+Curly+Putman"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Green%2C+Green+Grass+of+Home+Curly+Putman"
 ---
 
 ```chords

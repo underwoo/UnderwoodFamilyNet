@@ -3,6 +3,11 @@ title: "The Circle Game"
 artist: "Joni Mitchell"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Circle+Game+Joni+Mitchell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Circle+Game+Joni+Mitchell"
 ---
 
 ```chords

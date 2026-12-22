@@ -3,6 +3,11 @@ title: "Greenland Fisheries"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Greenland+Fisheries"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Greenland+Fisheries"
 ---
 
 ```chords

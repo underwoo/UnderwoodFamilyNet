@@ -3,6 +3,11 @@ title: "Faith of Man"
 artist: "Bill Staines"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Faith+of+Man+Bill+Staines"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Faith+of+Man+Bill+Staines"
 ---
 
 ```chords

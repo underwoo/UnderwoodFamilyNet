@@ -4,6 +4,11 @@ artist: "Becky Reardon"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
 notes: "An acappella round"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Don%27t+Fit+Becky+Reardon"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Don%27t+Fit+Becky+Reardon"
 ---
 
 ```chords

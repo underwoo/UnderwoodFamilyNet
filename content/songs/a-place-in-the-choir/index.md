@@ -3,6 +3,11 @@ title: "A Place in the Choir"
 artist: "Bill Staines"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=A+Place+in+the+Choir+Bill+Staines"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/A+Place+in+the+Choir+Bill+Staines"
 ---
 
 ```chords

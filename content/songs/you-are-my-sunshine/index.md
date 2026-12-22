@@ -3,6 +3,11 @@ title: "You Are My Sunshine"
 artist: "Jimmy Davis and Charles Mitchell"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=You+Are+My+Sunshine+Jimmy+Davis+and+Charles+Mitchell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/You+Are+My+Sunshine+Jimmy+Davis+and+Charles+Mitchell"
 ---
 
 ```chords

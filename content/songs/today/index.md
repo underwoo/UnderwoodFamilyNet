@@ -3,6 +3,11 @@ title: "Today"
 artist: "Sparks"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Today+Sparks"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Today+Sparks"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "The Praties"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Protest", "Miscellaneous", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Praties"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Praties"
 ---
 
 ```chords

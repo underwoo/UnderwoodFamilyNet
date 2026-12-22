@@ -4,6 +4,11 @@ artist: "Lyrics: traditionsl"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
 notes: "Music Gloria Barnes"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Angels+We+Have+Heard+On+High+Lyrics%3A+traditionsl"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Angels+We+Have+Heard+On+High+Lyrics%3A+traditionsl"
 ---
 
 ```chords

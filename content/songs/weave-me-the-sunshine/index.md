@@ -3,6 +3,11 @@ title: "Weave Me the Sunshine"
 artist: "Peter Yarrow"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Weave+Me+the+Sunshine+Peter+Yarrow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Weave+Me+the+Sunshine+Peter+Yarrow"
 ---
 
 ```chords

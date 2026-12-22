@@ -3,6 +3,11 @@ title: "Jesus Love Is Like a River"
 artist: "Oririn G. Hatch, Janice Kapp Perry"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Jesus+Love+Is+Like+a+River+Oririn+G.+Hatch"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Jesus+Love+Is+Like+a+River+Oririn+G.+Hatch"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "I’m In Love With a Big Blue Frog"
 artist: "Braunstein"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I%27m+In+Love+With+a+Big+Blue+Frog+Braunstein"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I%27m+In+Love+With+a+Big+Blue+Frog+Braunstein"
 ---
 
 ```chords

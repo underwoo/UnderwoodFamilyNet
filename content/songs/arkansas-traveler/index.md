@@ -3,6 +3,11 @@ title: "Arkansas Traveler"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Arkansas+Traveler"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Arkansas+Traveler"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Mr. Bojangles"
 artist: "Jerry Jeff Walker"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Mr.+Bojangles+Jerry+Jeff+Walker"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Mr.+Bojangles+Jerry+Jeff+Walker"
 ---
 
 ```chords

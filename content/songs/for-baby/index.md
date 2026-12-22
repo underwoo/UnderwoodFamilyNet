@@ -3,6 +3,11 @@ title: "For Baby"
 artist: "John Denver"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=For+Baby+John+Denver"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/For+Baby+John+Denver"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "When the Saints Go Marchin In"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=When+the+Saints+Go+Marchin+In"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/When+the+Saints+Go+Marchin+In"
 ---
 
 ```chords

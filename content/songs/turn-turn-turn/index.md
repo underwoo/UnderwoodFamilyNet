@@ -3,6 +3,11 @@ title: "Turn, Turn, Turn"
 artist: "Pete Seeger"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Turn%2C+Turn%2C+Turn+Pete+Seeger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Turn%2C+Turn%2C+Turn+Pete+Seeger"
 ---
 
 ```chords

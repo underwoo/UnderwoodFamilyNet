@@ -2,6 +2,11 @@
 title: "Five Hundred Miles"
 artist: "Hedy West"
 tabbed_by: "David Underwood"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Five+Hundred+Miles+Hedy+West"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Five+Hundred+Miles+Hedy+West"
 ---
 
 ```chords

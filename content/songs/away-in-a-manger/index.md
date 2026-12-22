@@ -3,6 +3,11 @@ title: "Away in a Manger"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Away+in+a+Manger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Away+in+a+Manger"
 ---
 
 ```chords

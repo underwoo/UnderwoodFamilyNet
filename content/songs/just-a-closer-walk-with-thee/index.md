@@ -3,6 +3,11 @@ title: "Just a Closer Walk With Thee"
 artist: "Kenneth Morris"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Just+a+Closer+Walk+With+Thee+Kenneth+Morris"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Just+a+Closer+Walk+With+Thee+Kenneth+Morris"
 ---
 
 ```chords

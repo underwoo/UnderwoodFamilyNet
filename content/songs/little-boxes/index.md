@@ -3,6 +3,11 @@ title: "Little Boxes"
 artist: "Malvina Reynolds"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Little+Boxes+Malvina+Reynolds"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Little+Boxes+Malvina+Reynolds"
 ---
 
 ```chords

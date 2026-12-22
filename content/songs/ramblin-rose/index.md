@@ -3,6 +3,11 @@ title: "Ramblin Rose"
 artist: "Noel and Joe Sherman"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Ramblin+Rose+Noel+and+Joe+Sherman"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Ramblin+Rose+Noel+and+Joe+Sherman"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Oh Susanna"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Oh+Susanna"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Oh+Susanna"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Three Ravens"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Love", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Three+Ravens"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Three+Ravens"
 ---
 
 ```chords

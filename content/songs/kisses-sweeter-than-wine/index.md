@@ -3,6 +3,11 @@ title: "Kisses Sweeter Than Wine"
 artist: "Paul Campbell & Joel Newm"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Kisses+Sweeter+Than+Wine+Paul+Campbell+%26+Joel+Newm"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Kisses+Sweeter+Than+Wine+Paul+Campbell+%26+Joel+Newm"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Pastures of Plenty"
 artist: "Woody Guthrie"
 tabbed_by: "David Underwood"
 categories: ["Protest", "Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Pastures+of+Plenty+Woody+Guthrie"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Pastures+of+Plenty+Woody+Guthrie"
 ---
 
 ```chords

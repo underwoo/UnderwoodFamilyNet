@@ -4,6 +4,11 @@ artist: "Music by Harold Arlen"
 tabbed_by: "David Underwood"
 categories: ["Show Tunes"]
 notes: "Lyrics by E.Y Harburg"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Over+the+Rainbow+Music+by+Harold+Arlen"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Over+the+Rainbow+Music+by+Harold+Arlen"
 ---
 
 ```chords

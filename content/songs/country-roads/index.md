@@ -3,6 +3,11 @@ title: "Country Roads"
 artist: "John Denver, Bill Danoff, Taffy Niven"
 tabbed_by: "David Underwood"
 categories: ["Wandering"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Country+Roads+John+Denver"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Country+Roads+John+Denver"
 ---
 
 ```chords

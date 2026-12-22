@@ -3,6 +3,11 @@ title: "The Tarantulas"
 artist: "Becky Reardon"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Tarantulas+Becky+Reardon"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Tarantulas+Becky+Reardon"
 ---
 
 ```chords

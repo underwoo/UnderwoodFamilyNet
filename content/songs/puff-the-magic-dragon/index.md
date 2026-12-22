@@ -3,6 +3,11 @@ title: "Puff the Magic Dragon"
 artist: "Peter Yarrow, Leonard Lipton"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Puff+the+Magic+Dragon+Peter+Yarrow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Puff+the+Magic+Dragon+Peter+Yarrow"
 ---
 
 ```chords

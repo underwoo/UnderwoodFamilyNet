@@ -3,6 +3,11 @@ title: "My Grandfather’s Clock"
 artist: "Henry Clay Work"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=My+Grandfather%27s+Clock+Henry+Clay+Work"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/My+Grandfather%27s+Clock+Henry+Clay+Work"
 ---
 
 ```chords

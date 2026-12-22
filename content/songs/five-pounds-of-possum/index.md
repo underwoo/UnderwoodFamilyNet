@@ -3,6 +3,11 @@ title: "Five Pounds of Possum"
 artist: "unknown"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Five+Pounds+of+Possum+unknown"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Five+Pounds+of+Possum+unknown"
 ---
 
 ```chords

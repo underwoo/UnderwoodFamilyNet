@@ -3,6 +3,11 @@ title: "America the Beautiful"
 artist: "Bates/Ward"
 tabbed_by: "David Underwood"
 categories: ["Patriotic"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=America+the+Beautiful+Bates%2FWard"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/America+the+Beautiful+Bates%2FWard"
 ---
 
 ```chords

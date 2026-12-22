@@ -3,6 +3,11 @@ title: "I’ll Fly Away"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I%27ll+Fly+Away"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I%27ll+Fly+Away"
 ---
 
 ```chords

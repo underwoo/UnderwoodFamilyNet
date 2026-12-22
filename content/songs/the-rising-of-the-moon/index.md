@@ -3,6 +3,11 @@ title: "The Rising of the Moon"
 artist: "Lyrics, John Keegan Casey (1846-1879)"
 tabbed_by: "David Underwood"
 categories: ["War"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Rising+of+the+Moon+Lyrics"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Rising+of+the+Moon+Lyrics"
 ---
 
 ```chords

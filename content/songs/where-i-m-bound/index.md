@@ -3,6 +3,11 @@ title: "Where I’m Bound"
 artist: "Tom Paxton"
 tabbed_by: "David Underwood"
 categories: ["Wandering"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Where+I%27m+Bound+Tom+Paxton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Where+I%27m+Bound+Tom+Paxton"
 ---
 
 ```chords

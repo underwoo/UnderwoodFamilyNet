@@ -3,6 +3,11 @@ title: "The Times They Are a Changin’"
 artist: "Bob Dylan"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Times+They+Are+a+Changin%27+Bob+Dylan"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Times+They+Are+a+Changin%27+Bob+Dylan"
 ---
 
 ```chords

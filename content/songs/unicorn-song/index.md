@@ -3,6 +3,11 @@ title: "Unicorn Song"
 artist: "Margie Adam"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Unicorn+Song+Margie+Adam"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Unicorn+Song+Margie+Adam"
 ---
 
 ```chords

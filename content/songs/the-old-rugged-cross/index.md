@@ -3,6 +3,11 @@ title: "The Old Rugged Cross"
 artist: "George Bennard"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Old+Rugged+Cross+George+Bennard"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Old+Rugged+Cross+George+Bennard"
 ---
 
 ```chords

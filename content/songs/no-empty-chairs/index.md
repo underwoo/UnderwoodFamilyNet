@@ -3,6 +3,11 @@ title: "No Empty Chairs"
 artist: "Orrin G. Hatch, Janice Kapp Perry"
 tabbed_by: "David Underwood"
 categories: ["Gospel"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=No+Empty+Chairs+Orrin+G.+Hatch"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/No+Empty+Chairs+Orrin+G.+Hatch"
 ---
 
 ```chords

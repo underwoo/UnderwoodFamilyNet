@@ -3,6 +3,11 @@ title: "Come, Come, Ye Saints"
 artist: "William Clayton"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Come%2C+Come%2C+Ye+Saints+William+Clayton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Come%2C+Come%2C+Ye+Saints+William+Clayton"
 ---
 
 ```chords

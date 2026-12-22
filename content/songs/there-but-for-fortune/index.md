@@ -3,6 +3,11 @@ title: "There but for Fortune"
 artist: "Phil Ochs"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=There+but+for+Fortune+Phil+Ochs"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/There+but+for+Fortune+Phil+Ochs"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "The Streets of Laredo"
 artist: "John and Alan Lomax"
 tabbed_by: "David Underwood"
 categories: ["Ballads"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Streets+of+Laredo+John+and+Alan+Lomax"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Streets+of+Laredo+John+and+Alan+Lomax"
 ---
 
 ```chords

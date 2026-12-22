@@ -4,6 +4,11 @@ artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
 notes: "Revelations 21:12-13"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Twelve+Gates+To+the+City"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Twelve+Gates+To+the+City"
 ---
 
 ```chords

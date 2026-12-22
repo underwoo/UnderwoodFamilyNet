@@ -3,6 +3,11 @@ title: "Sloop John B"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Sloop+John+B"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Sloop+John+B"
 ---
 
 ```chords

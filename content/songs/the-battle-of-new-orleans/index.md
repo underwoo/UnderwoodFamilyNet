@@ -3,6 +3,11 @@ title: "The Battle of New Orleans"
 artist: "Jimmy Driftwood"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Fun", "War"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Battle+of+New+Orleans+Jimmy+Driftwood"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Battle+of+New+Orleans+Jimmy+Driftwood"
 ---
 
 ```chords

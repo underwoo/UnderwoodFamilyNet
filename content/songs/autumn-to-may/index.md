@@ -3,6 +3,11 @@ title: "Autumn to May"
 artist: "Peter Yarrow, Paul Stookey"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Autumn+to+May+Peter+Yarrow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Autumn+to+May+Peter+Yarrow"
 ---
 
 ```chords

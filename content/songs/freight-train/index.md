@@ -2,6 +2,11 @@
 title: "Freight Train"
 artist: "Elizabeth Cotton"
 tabbed_by: "David Underwood"
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Freight+Train+Elizabeth+Cotton"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Freight+Train+Elizabeth+Cotton"
 ---
 
 ```chords

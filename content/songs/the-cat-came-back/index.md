@@ -3,6 +3,11 @@ title: "The Cat Came Back"
 artist: "Harry S. Miller"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Cat+Came+Back+Harry+S.+Miller"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Cat+Came+Back+Harry+S.+Miller"
 ---
 
 ```chords

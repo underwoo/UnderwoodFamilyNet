@@ -3,6 +3,11 @@ title: "The Big Rock Candy Mountain"
 artist: "Harry McClintock"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Big+Rock+Candy+Mountain+Harry+McClintock"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Big+Rock+Candy+Mountain+Harry+McClintock"
 ---
 
 ```chords

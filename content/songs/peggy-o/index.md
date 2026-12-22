@@ -3,6 +3,11 @@ title: "Peggy-O"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Traditional", "Wandering"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Peggy-O"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Peggy-O"
 ---
 
 ```chords

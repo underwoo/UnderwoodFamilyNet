@@ -3,6 +3,11 @@ title: "Wild Mountain Thyme"
 artist: "Francis McPeake"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wild+Mountain+Thyme+Francis+McPeake"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wild+Mountain+Thyme+Francis+McPeake"
 ---
 
 ```chords

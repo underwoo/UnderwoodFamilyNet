@@ -3,6 +3,11 @@ title: "Ode to Birthdays"
 artist: "Arrogant Worms"
 tabbed_by: "David Underwood"
 categories: ["Fun"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Ode+to+Birthdays+Arrogant+Worms"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Ode+to+Birthdays+Arrogant+Worms"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "I Come and Stand at Every Door"
 artist: "Seeger, Hickman"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Come+and+Stand+at+Every+Door+Seeger"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Come+and+Stand+at+Every+Door+Seeger"
 ---
 
 ```chords

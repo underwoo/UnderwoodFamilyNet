@@ -3,6 +3,11 @@ title: "Marvelous Little Toy"
 artist: "Bob Dylan"
 tabbed_by: "David Underwood"
 categories: ["Ballads", "Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Marvelous+Little+Toy+Bob+Dylan"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Marvelous+Little+Toy+Bob+Dylan"
 ---
 
 ```chords

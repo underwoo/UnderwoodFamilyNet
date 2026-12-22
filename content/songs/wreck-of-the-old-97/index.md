@@ -3,6 +3,11 @@ title: "Wreck of the Old 97"
 artist: "Charles Noell"
 tabbed_by: "David Underwood"
 notes: "See Wikipedia for more information on authorship."
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Wreck+of+the+Old+97+Charles+Noell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Wreck+of+the+Old+97+Charles+Noell"
 ---
 
 ```chords

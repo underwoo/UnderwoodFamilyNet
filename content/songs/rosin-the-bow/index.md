@@ -3,6 +3,11 @@ title: "Rosin the Bow"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Fun", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Rosin+the+Bow"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Rosin+the+Bow"
 ---
 
 ```chords

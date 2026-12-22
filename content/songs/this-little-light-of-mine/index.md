@@ -3,6 +3,11 @@ title: "This Little Light of Mine"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Gospel", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=This+Little+Light+of+Mine"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/This+Little+Light+of+Mine"
 ---
 
 ```chords

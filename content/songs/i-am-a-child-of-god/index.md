@@ -3,6 +3,11 @@ title: "I Am a Child of God"
 artist: "Naomi W. Randall, Mildred T. Perrit"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Am+a+Child+of+God+Naomi+W.+Randall"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Am+a+Child+of+God+Naomi+W.+Randall"
 ---
 
 ```chords

@@ -3,6 +3,11 @@ title: "Both Sides Now"
 artist: "Joni Mitchell"
 tabbed_by: "David Underwood"
 categories: ["Protest"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Both+Sides+Now+Joni+Mitchell"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Both+Sides+Now+Joni+Mitchell"
 ---
 
 ```chords

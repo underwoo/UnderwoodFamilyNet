@@ -3,6 +3,11 @@ title: "The Cherry Tree Carol"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=The+Cherry+Tree+Carol"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/The+Cherry+Tree+Carol"
 ---
 
 ```chords

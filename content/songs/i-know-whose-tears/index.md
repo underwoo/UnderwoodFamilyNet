@@ -3,6 +3,11 @@ title: "I Know Whose Tears"
 artist: "Joe Newberry"
 tabbed_by: "David Underwood"
 categories: ["Miscellaneous"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=I+Know+Whose+Tears+Joe+Newberry"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/I+Know+Whose+Tears+Joe+Newberry"
 ---
 
 ```chords

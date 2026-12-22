@@ -3,6 +3,11 @@ title: "Joseph Smith’s First Prayer"
 artist: "George Manwaring, Sylanus Billings Pond"
 tabbed_by: "David Underwood"
 categories: ["Church Hymns"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Joseph+Smith%27s+First+Prayer+George+Manwaring"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Joseph+Smith%27s+First+Prayer+George+Manwaring"
 ---
 
 ```chords

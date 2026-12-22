@@ -3,6 +3,11 @@ title: "Tie a Yellow Ribbon"
 artist: "L. Russell Brown, Erwin Levine"
 tabbed_by: "David Underwood"
 categories: ["Love"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Tie+a+Yellow+Ribbon+L.+Russell+Brown"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Tie+a+Yellow+Ribbon+L.+Russell+Brown"
 ---
 
 ```chords

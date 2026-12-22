@@ -3,6 +3,11 @@ title: "Good King Wenceslas"
 artist: "Traditional"
 tabbed_by: "David Underwood"
 categories: ["Christmas", "Traditional"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=Good+King+Wenceslas"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/Good+King+Wenceslas"
 ---
 
 ```chords

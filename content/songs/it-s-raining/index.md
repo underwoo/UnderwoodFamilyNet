@@ -3,6 +3,11 @@ title: "It’s Raining"
 artist: "Arranged by Peter Paul and Mary"
 tabbed_by: "David Underwood"
 categories: ["Children"]
+listen:
+  - label: "YouTube"
+    url: "https://www.youtube.com/results?search_query=It%27s+Raining+Arranged+by+Peter+Paul+and+Mary"
+  - label: "Spotify"
+    url: "https://open.spotify.com/search/It%27s+Raining+Arranged+by+Peter+Paul+and+Mary"
 ---
 
 ```chords
